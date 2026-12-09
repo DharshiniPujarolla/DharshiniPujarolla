@@ -48,7 +48,12 @@ B.Tech CSE (AI/ML) student at **SRM IST Chennai** building practical experience 
 ### FlashCard App ###
 - App for learning French vocabulary with your progress tracked
 - Flash card flips after 3 seconds
-- Built using Python, Tkinter and pandas 
+- Built using Python, Tkinter and pandas
+
+### AI Customer Support Triage Agent ###
+- AI-powered agent that classifies customer messages into URGENT, NORMAL, LOW and SPAM categories.
+- Uses Google Gemini, ChromaDB and RAG to retrieve relevant policies and generate responses.
+- Built with Python, Pydantic and Gemini Function Calling for structured outputs and automated support actions.
 
 ---
 
